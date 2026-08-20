@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+.env
+
+# Node / React
+node_modules/
+dist/
+build/
+.env.local
+
+# MySQL Workbench
+*.mwb.bak
+*.mwb~
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+*.log
