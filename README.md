@@ -742,7 +742,7 @@ The system should allow users to:
 | CSS | Frontend Styling |
 | JavaScript | Frontend Logic |
 | MySQL | Database |
-| C++ / Java / Python | Scheduling & Backend Logic |
+| C++ / Java | Scheduling & Backend Logic |
 
 ---
 
